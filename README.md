@@ -18,8 +18,9 @@ No product images are included.
 
 ## Changes compared to Open Food Facts
 
-- **Selection:** products sold in Germany (`countries_tags` contains `en:germany`) with a valid barcode (GTIN check
-  digit, no in-store codes) and energy, protein, fat and carbohydrates per 100 g; the most scanned products by
+- **Selection:** products sold in Germany (`countries_tags` contains `en:germany`) with a German product name
+  (`product_name_de`), a valid barcode (GTIN check digit, no in-store codes) and energy, protein, fat and
+  carbohydrates per 100 g; taken from the JSONL export; the most scanned products by
   `unique_scans_n`. Once selected, a product stays in the selection.
 - **Skipped as implausible:** more than 900 kcal per 100 g, protein + fat + carbohydrates above 105 g per 100 g, or any
   nutrient outside 0–100 g per 100 g.
@@ -32,7 +33,7 @@ No product images are included.
 
 ## Columns
 
-`barcode, name, brand, quantity, package_grams, stores, allergens, labels, energy_kcal_100g, protein_100g, fat_100g,
+`barcode, name_de, brand, quantity, package_grams, stores, allergens, labels, countries, energy_kcal_100g, protein_100g, fat_100g,
 carbo_100g, sat_fat_100g, mono_fat_100g, poly_fat_100g, sugar_100g, lactose_100g, fiber_100g, salt_100g,
 portion_grams, name_en, name_ru, search_keys, off_modified_at`
 
